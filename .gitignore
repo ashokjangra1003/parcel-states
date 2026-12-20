@@ -1,0 +1,8 @@
+/parcel-states
+/parcel-states.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
